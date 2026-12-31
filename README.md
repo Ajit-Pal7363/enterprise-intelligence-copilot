@@ -1,6 +1,6 @@
 # 🧭 Enterprise Intelligence Copilot
 
-**Live demo:** _add your Streamlit URL here after deploying (see DEPLOY.md)_
+**[🚀 Live Demo](https://enterprise-intelligence-copilot-ntci4rwkgyzsapdqjbred5.streamlit.app/)**
 
 Ask business questions in plain English. A router sends each question to one of three engines:
 
@@ -59,8 +59,3 @@ Rebuild the DB from raw Kaggle CSVs: `python scripts/build_olist_db.py path/to/c
 ## Limitations
 37 eval questions · extractive answers by default · review themes are keyword rules, not a trained model · revenue excludes freight ·
 Olist ends Aug 2018 so "last quarter" = 2018-Q2 · demo is not legal/financial advice · Olist is CC BY-NC-SA 4.0 (non-commercial, attribution).
-
-## Resume bullets (every claim below is measured in this repo)
-- Built a RAG + Text-to-SQL analytics copilot over 99k real e-commerce orders and two real documents (144-page SEC 10-K, India e-commerce rules); deployed publicly with Streamlit.
-- Verified SQL answers against independent pandas ground truth (10/10); layered SQL safety (validator + engine authorizer + read-only) blocked 25/25 attack queries.
-- Benchmarked BM25, TF-IDF-dense, RRF hybrid and reranking on 37 labelled questions; found the reranker hurt hit@1 and removed it.

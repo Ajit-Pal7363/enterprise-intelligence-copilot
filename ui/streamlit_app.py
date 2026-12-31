@@ -48,8 +48,7 @@ with st.sidebar:
     role = st.selectbox("Your role (access control demo)", ["analyst", "viewer", "admin"],
                         help="viewer: documents only. analyst/admin: documents + SQL analytics + review intelligence.")
     mode = st.selectbox("Retrieval mode", ["hybrid", "bm25", "dense"], help="hybrid = BM25 + dense fused with RRF")
-    st.caption(f"{len(cp.chunks)} chunks indexed • embedder: `{cp.retriever.emb.name}` • "
-               f"LLM: {'on' if llm.available() else 'off (extractive answers)'}")
+    st.caption(f"{len(cp.chunks)} document chunks indexed • Hybrid retrieval (BM25 + dense, RRF) • Evidence-grounded answers with citations")
     st.markdown("---")
     st.caption("**Data:** Olist Brazilian E-Commerce (Kaggle, CC BY-NC-SA 4.0) · Amazon 10-K FY2025 (SEC) · "
                "Consumer Protection (E-Commerce) Rules 2020 (India, via TaxGuru). Portfolio demo, not legal or financial advice.")
